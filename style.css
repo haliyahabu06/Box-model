@@ -1,0 +1,18 @@
+.fact-file{
+    width: 260px; /*content area*/
+    padding: 25px;/*space inside*/
+border: 4px solid forestgreen; /*visible edge*/
+margin: 30px;/*space outside*/
+
+background-color:  lightsalmon;
+
+}
+.fact-file1{
+    width: 50px; /*content area*/
+    padding: 25px;/*space inside*/
+    border: 10px dotted purple;/*visible edge*/
+    margin: 20px;/*space outside*/
+    background-color: plum;
+}
+
+
